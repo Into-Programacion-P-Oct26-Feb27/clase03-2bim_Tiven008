@@ -32,7 +32,8 @@ public class Ejemplo062 {
                 
                 if (sumaIndices % 2 == 0 && sumaIndices > 0){
                     /*
-                    
+                    Solo se suma el valor cuando la suma de los indices (fila + col)
+                    es par y ademas mayor a 0
                     */
                     suma = suma + valor;
                 }
